@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>纪念张雪峰，也提醒每一个正在硬扛的人</title>
+    <meta
+      name="description"
+      content="一个纪念张雪峰并呼吁公众关注健康、睡眠、体检与身体预警信号的单页网站。"
+    />
+    <link rel="stylesheet" href="./styles/main.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="site-mark" href="#top">mourn_xuefeng</a>
+        <nav class="site-nav">
+          <a href="#memorial">纪念互动</a>
+          <a href="#health">健康倡议</a>
+          <a href="#resources">资源参考</a>
+        </nav>
+      </header>
+
+      <main id="top">
+        <section class="hero section">
+          <div class="hero__copy">
+            <span class="eyebrow">纪念与健康倡议</span>
+            <h1>纪念张雪峰，也提醒每一个正在硬扛的人</h1>
+            <p class="hero__lead">
+              愿这场告别，不只停留在悲伤，也成为一次对生命与健康的认真对待。
+            </p>
+            <div class="hero__actions">
+              <button class="button button--primary" type="button" data-hero-action="#memorial">
+                献上一束花
+              </button>
+              <button class="button button--ghost" type="button" data-hero-action="#lamp">
+                点亮一盏灯
+              </button>
+              <button class="button button--ghost" type="button" data-hero-action="#message-form">
+                写下留言
+              </button>
+            </div>
+            <p class="hero__hint">愿哀思化作提醒，愿忙碌的人也记得照顾自己。</p>
+          </div>
+
+          <aside class="hero__visual">
+            <div class="hero-card">
+              <span class="hero-card__badge">2026.03.24</span>
+              <h2>愿告别不只留下悲伤</h2>
+              <p>也留下对睡眠、体检、压力与身体信号的认真。</p>
+              <div class="hero-card__orb hero-card__orb--gold"></div>
+              <div class="hero-card__orb hero-card__orb--green"></div>
+            </div>
+            <div class="stats-grid" data-stats>
+              <article class="stat-card">
+                <span class="stat-card__label">献花人数</span>
+                <strong class="stat-card__value">28,431</strong>
+              </article>
+            </div>
+          </aside>
+        </section>
+
+        <section class="section section--split">
+          <div class="section-heading">
+            <span class="eyebrow">纪念引言</span>
+            <h2>有些离开，让无数人重新停下来</h2>
+            <p>
+              他的声音曾陪伴很多人做出人生选择，而这一次，留下来的却是一次沉重的提醒：
+              再忙，也不能忽略身体发出的信号。
+            </p>
+          </div>
+          <div class="quote-card">
+            <p>
+              “纪念，不只是回望一个人带来的影响，也是在提醒每一个仍然奔波的人：健康从来不是可以无限透支的筹码。”
+            </p>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="section-heading">
+            <span class="eyebrow">公众记忆</span>
+            <h2>人们为何记住他</h2>
+          </div>
+          <div class="memory-grid" data-memory-cards>
+            <article class="memory-card">
+              <h3>敢说真话的表达风格</h3>
+              <p>很多人记住他的原因，不是华丽修辞，而是那种直白、清醒、能让人停下来重新思考的表达方式。</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section section--double">
+          <div>
+            <div class="section-heading">
+              <span class="eyebrow">事件与哀思</span>
+              <h2>一次令人惋惜的告别</h2>
+              <p>
+                根据公开报道，张雪峰于近日离世。这一消息引发了广泛关注，也让许多人在哀痛之外，
+                重新看向长期熬夜、压力累积、忽视预警信号这些常被轻视的问题。
+              </p>
+            </div>
+            <div class="timeline" data-timeline></div>
+          </div>
+
+          <div id="health">
+            <div class="section-heading">
+              <span class="eyebrow">健康倡议</span>
+              <h2>别等失去以后，才看见身体的求救</h2>
+              <p>
+                熬夜、久坐、情绪压力、胸闷心悸、长期疲惫……很多问题并不是突然发生，而是被忽视了太久。
+              </p>
+            </div>
+            <div class="signal-grid" data-health-signals></div>
+          </div>
+        </section>
+
+        <section class="section section--double" id="memorial">
+          <div class="panel">
+            <div class="section-heading">
+              <span class="eyebrow">线上纪念</span>
+              <h2>献上一束花，留一份想念</h2>
+              <p>你可以为他献上一束花，也为每一个仍在咬牙坚持的人留下一点温柔提醒。</p>
+            </div>
+
+            <div class="flower-picker" data-flower-picker></div>
+            <div class="quick-messages" data-quick-messages></div>
+
+            <form class="message-form" id="message-form" data-message-form>
+              <label>
+                昵称
+                <input
+                  type="text"
+                  maxlength="20"
+                  placeholder="匿名访客"
+                  data-author-input
+                />
+              </label>
+              <label>
+                留言
+                <textarea
+                  rows="4"
+                  maxlength="80"
+                  placeholder="留下些什么，给他，也给仍在忙碌中的人"
+                  data-message-input
+                ></textarea>
+              </label>
+              <div class="form-actions">
+                <button class="button button--primary" type="submit">献花并留言</button>
+                <button class="button button--ghost" type="button" id="lamp" data-light-lamp>
+                  点亮心灯
+                </button>
+              </div>
+            </form>
+
+            <p class="feedback" aria-live="polite" data-memorial-feedback>
+              谢谢你来到这里，留下一份安静的想念。
+            </p>
+          </div>
+
+          <div class="panel panel--muted">
+            <div class="section-heading">
+              <span class="eyebrow">留言花海</span>
+              <h2>写下一句话</h2>
+            </div>
+            <div class="message-wall" data-message-list></div>
+          </div>
+        </section>
+
+        <section class="section section--double">
+          <div class="panel">
+            <div class="section-heading">
+              <span class="eyebrow">行动承诺</span>
+              <h2>把纪念变成行动</h2>
+              <p>选择一件你愿意从今天开始做到的小事。</p>
+            </div>
+
+            <form data-pledge-form>
+              <div class="pledge-grid" data-pledge-options></div>
+              <div class="form-actions">
+                <button class="button button--primary" type="submit">我愿意从今天开始</button>
+              </div>
+            </form>
+
+            <p class="feedback" aria-live="polite" data-pledge-feedback>
+              纪念不只是一束花，也是一点点改变。
+            </p>
+          </div>
+
+          <div class="panel panel--accent">
+            <div class="section-heading">
+              <span class="eyebrow">分享卡片</span>
+              <h2>把这份提醒传递出去</h2>
+            </div>
+            <div class="share-actions">
+              <button class="button button--ghost is-selected" type="button" data-share-variant="memorial">
+                生成纪念卡片
+              </button>
+              <button class="button button--ghost" type="button" data-share-variant="health">
+                生成健康倡议海报
+              </button>
+            </div>
+            <div class="share-preview" data-share-preview></div>
+            <div class="share-toolbar">
+              <button class="button button--ghost" type="button" data-copy-card>复制卡片文案</button>
+              <button class="button button--primary" type="button" data-download-card>下载 SVG 卡片</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="resources">
+          <div class="section-heading">
+            <span class="eyebrow">资源参考</span>
+            <h2>来源与素材建议</h2>
+            <p>首版页面优先采用原创文案、象征性视觉与权威健康链接，不直接搬运新闻全文。</p>
+          </div>
+          <div class="resource-grid" data-resource-groups></div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>本页面用于纪念张雪峰，并呼吁公众关注健康、作息与体检。</p>
+        <p>人物信息与相关新闻内容请以公开报道为准，若涉及素材版权问题，请联系站点处理。</p>
+      </footer>
+    </div>
+
+    <noscript>
+      <div class="noscript-banner">此页面的献花、留言与分享功能需要开启 JavaScript。</div>
+    </noscript>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
